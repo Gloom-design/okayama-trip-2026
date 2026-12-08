@@ -1,0 +1,41 @@
+{
+  "id": "./",
+  "name": "岡山・姬路・倉敷 5日冬日小旅行",
+  "short_name": "岡山冬日旅",
+  "description": "2026.12.20 - 12.24 sylvia & Max 日系繪本風旅遊行程、地圖、虎航登機證優惠與準備清單",
+  "lang": "zh-Hant",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFCF6",
+  "theme_color": "#FFFCF6",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

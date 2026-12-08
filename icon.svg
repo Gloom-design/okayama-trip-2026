@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" fill="#FFFCF6" />
+  <rect x="10" y="10" width="160" height="160" rx="34" fill="#A8D3E6" stroke="#3E3A39" stroke-width="6" />
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="13" y="13" width="154" height="154" rx="31" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <!-- 和紙白雪地 -->
+    <rect x="10" y="118" width="160" height="62" fill="#FFFCF6" />
+    <line x1="10" y1="118" x2="170" y2="118" stroke="#3E3A39" stroke-width="5" />
+
+    <!-- 雪白姬路城小剪影 -->
+    <rect x="104" y="94" width="42" height="24" fill="#FFFFFF" stroke="#3E3A39" stroke-width="4" stroke-linejoin="round" />
+    <polygon points="98,96 125,82 152,96" fill="#F6D27A" stroke="#3E3A39" stroke-width="4" stroke-linejoin="round" />
+    <rect x="113" y="72" width="24" height="14" fill="#FFFFFF" stroke="#3E3A39" stroke-width="4" stroke-linejoin="round" />
+    <polygon points="108,74 125,62 142,74" fill="#F6D27A" stroke="#3E3A39" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- 冬日雪花 -->
+    <circle cx="36" cy="40" r="4" fill="#FFFFFF" />
+    <circle cx="146" cy="38" r="4.5" fill="#FFFFFF" />
+    <circle cx="96" cy="32" r="3.5" fill="#FFFFFF" />
+
+    <!-- 岡山大桃子 -->
+    <path d="M74 58 Q86 36 106 44 Q96 62 74 58 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="5" stroke-linejoin="round" />
+    <path d="M74 58 C42 50 26 74 28 102 C30 130 56 146 74 150 C92 146 118 130 120 102 C122 74 106 50 74 58 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="5" stroke-linejoin="round" />
+    <path d="M74 62 Q68 96 74 146" fill="none" stroke="#3E3A39" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- 可愛表情 -->
+    <circle cx="56" cy="100" r="4" fill="#3E3A39" />
+    <circle cx="92" cy="100" r="4" fill="#3E3A39" />
+    <ellipse cx="47" cy="108" rx="6" ry="3.5" fill="#F6D27A" />
+    <ellipse cx="101" cy="108" rx="6" ry="3.5" fill="#F6D27A" />
+    <path d="M68.6 109.7 A6 6 0 0 0 79.4 109.7" fill="none" stroke="#3E3A39" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+  <!-- 外框再疊一層確保邊角俐落 -->
+  <rect x="10" y="10" width="160" height="160" rx="34" fill="none" stroke="#3E3A39" stroke-width="6" />
+</svg>
