@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T09:40:00+08:00",
+  "updatedAt": "2026-12-09T02:34:31.531Z",
   "hero": {
     "leftTag": "❄️ 2026.12.20 – 12.24（5天4夜）",
     "rightTag": "sylvia & Max 專屬手冊",
@@ -79,16 +79,20 @@
         },
         {
           "id": "d1_e2",
-          "time": "06:30 - 07:30",
+          "time": "06:30 - 07:45",
           "type": "前往機場",
           "title": "家 → 桃園機場（第2航廈）",
           "transport": "開車",
+          "mustGo": false,
+          "hasCoupon": false,
+          "note": "",
           "maps": [
             {
               "label": "桃園機場 T2",
               "url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%BA%8C%E8%88%AA%E5%BB%88%20P4%E5%81%9C%E8%BB%8A%E5%A0%B4"
             }
-          ]
+          ],
+          "extraLink": null
         },
         {
           "id": "d1_e3",
@@ -856,14 +860,46 @@
         "pdfUrl": "https://static.tigerairtw.com/www/events/2611OKJ/%E7%99%BB%E6%A9%9F%E8%AD%89%E5%84%AA%E6%83%A0-%E7%BE%8E%E9%A3%9F.pdf",
         "accentBg": "bg-coral",
         "shops": [
-          { "id": "cf_1", "name": "からふね屋咖啡 Karafuneya", "url": "https://karafuneya.jp" },
-          { "id": "cf_2", "name": "炸牛排京都勝牛", "url": "https://gyukatsu-kyotokatsugyu.com/" },
-          { "id": "cf_3", "name": "食堂園", "url": "https://shokudoen-okayama.com" },
-          { "id": "cf_4", "name": "八之子本舖", "url": "https://www.hachinokohonpo.co.jp" },
-          { "id": "cf_5", "name": "櫻室町", "url": "https://sakuramuromachi.co.jp/" },
-          { "id": "cf_6", "name": "牛窗青島", "url": "https://ushimado-aoshima.com/" },
-          { "id": "cf_7", "name": "Kakky's Bar", "url": "https://kakkysbar.com/" },
-          { "id": "cf_8", "name": "美作農園採果", "url": "https://mimaen.co.jp/cn/fruitpicking/" }
+          {
+            "id": "cf_1",
+            "name": "からふね屋咖啡 Karafuneya",
+            "url": "https://karafuneya.jp"
+          },
+          {
+            "id": "cf_2",
+            "name": "炸牛排京都勝牛",
+            "url": "https://gyukatsu-kyotokatsugyu.com/"
+          },
+          {
+            "id": "cf_3",
+            "name": "食堂園",
+            "url": "https://shokudoen-okayama.com"
+          },
+          {
+            "id": "cf_4",
+            "name": "八之子本舖",
+            "url": "https://www.hachinokohonpo.co.jp"
+          },
+          {
+            "id": "cf_5",
+            "name": "櫻室町",
+            "url": "https://sakuramuromachi.co.jp/"
+          },
+          {
+            "id": "cf_6",
+            "name": "牛窗青島",
+            "url": "https://ushimado-aoshima.com/"
+          },
+          {
+            "id": "cf_7",
+            "name": "Kakky's Bar",
+            "url": "https://kakkysbar.com/"
+          },
+          {
+            "id": "cf_8",
+            "name": "美作農園採果",
+            "url": "https://mimaen.co.jp/cn/fruitpicking/"
+          }
         ]
       },
       "discount": {
@@ -872,14 +908,47 @@
         "pdfUrl": "https://static.tigerairtw.com/www/events/2611OKJ/%E7%99%BB%E6%A9%9F%E8%AD%89%E5%84%AA%E6%83%A0-%E6%8A%98%E6%89%A3.pdf",
         "accentBg": "bg-mizu",
         "shops": [
-          { "id": "cd_1", "name": "Bic Camera 岡山站前店", "url": "https://www.biccamera.com/bc/i/shop/shoplist/shop102.jsp", "highlight": "Day 1 順路必用" },
-          { "id": "cd_2", "name": "格蘭比亞岡山飯店", "url": "https://www.granvia-oka.co.jp/" },
-          { "id": "cd_3", "name": "獨步館", "url": "https://www.doppokan.jp/" },
-          { "id": "cd_4", "name": "招財貓美術館", "url": "http://www.manekineko-m.jp" },
-          { "id": "cd_5", "name": "平成租車", "url": "https://www.heisei-car.jp/" },
-          { "id": "cd_6", "name": "菊池酒造", "url": "https://kikuchishuzo.co.jp/" },
-          { "id": "cd_7", "name": "白桃", "url": "https://www.hakutou.jp/" },
-          { "id": "cd_8", "name": "真庭觀光", "url": "https://www.maniwa.or.jp/tw/" }
+          {
+            "id": "cd_1",
+            "name": "Bic Camera 岡山站前店",
+            "url": "https://www.biccamera.com/bc/i/shop/shoplist/shop102.jsp",
+            "highlight": "Day 1 順路必用"
+          },
+          {
+            "id": "cd_2",
+            "name": "格蘭比亞岡山飯店",
+            "url": "https://www.granvia-oka.co.jp/"
+          },
+          {
+            "id": "cd_3",
+            "name": "獨步館",
+            "url": "https://www.doppokan.jp/"
+          },
+          {
+            "id": "cd_4",
+            "name": "招財貓美術館",
+            "url": "http://www.manekineko-m.jp"
+          },
+          {
+            "id": "cd_5",
+            "name": "平成租車",
+            "url": "https://www.heisei-car.jp/"
+          },
+          {
+            "id": "cd_6",
+            "name": "菊池酒造",
+            "url": "https://kikuchishuzo.co.jp/"
+          },
+          {
+            "id": "cd_7",
+            "name": "白桃",
+            "url": "https://www.hakutou.jp/"
+          },
+          {
+            "id": "cd_8",
+            "name": "真庭觀光",
+            "url": "https://www.maniwa.or.jp/tw/"
+          }
         ]
       },
       "souvenir": {
@@ -888,40 +957,138 @@
         "pdfUrl": "https://static.tigerairtw.com/www/events/2611OKJ/%E7%99%BB%E6%A9%9F%E8%AD%89%E5%84%AA%E6%83%A0-%E7%B4%80%E5%BF%B5%E5%93%81.pdf",
         "accentBg": "bg-wakatake",
         "shops": [
-          { "id": "cs_1", "name": "岡山高島屋", "url": "https://www.takashimaya.co.jp/okayama/", "highlight": "Day 1 順路必用" },
-          { "id": "cs_2", "name": "倉敷長春藤廣場酒店", "url": "https://www.ivysquare.co.jp/", "highlight": "Day 4 順路必用" },
-          { "id": "cs_3", "name": "大原美術館", "url": "https://www.ohara.or.jp/" },
-          { "id": "cs_4", "name": "岡山觀光巴士一日遊", "url": "https://www.rsk.co.jp/special/okayama_bus_tour/zh-tw/" },
-          { "id": "cs_5", "name": "兒島牛仔褲／Flat 疊緣", "url": "https://flat-kojimaberi.com/" },
-          { "id": "cs_6", "name": "瀨戶內兒島飯店", "url": "https://www.setouchi-kojima-hotel.jp/" },
-          { "id": "cs_7", "name": "酒一筋", "url": "https://www.sakehitosuji.co.jp/" }
+          {
+            "id": "cs_1",
+            "name": "岡山高島屋",
+            "url": "https://www.takashimaya.co.jp/okayama/",
+            "highlight": "Day 1 順路必用"
+          },
+          {
+            "id": "cs_2",
+            "name": "倉敷長春藤廣場酒店",
+            "url": "https://www.ivysquare.co.jp/",
+            "highlight": "Day 4 順路必用"
+          },
+          {
+            "id": "cs_3",
+            "name": "大原美術館",
+            "url": "https://www.ohara.or.jp/"
+          },
+          {
+            "id": "cs_4",
+            "name": "岡山觀光巴士一日遊",
+            "url": "https://www.rsk.co.jp/special/okayama_bus_tour/zh-tw/"
+          },
+          {
+            "id": "cs_5",
+            "name": "兒島牛仔褲／Flat 疊緣",
+            "url": "https://flat-kojimaberi.com/"
+          },
+          {
+            "id": "cs_6",
+            "name": "瀨戶內兒島飯店",
+            "url": "https://www.setouchi-kojima-hotel.jp/"
+          },
+          {
+            "id": "cs_7",
+            "name": "酒一筋",
+            "url": "https://www.sakehitosuji.co.jp/"
+          }
         ]
       }
     }
   },
   "checklists": {
     "todo": [
-      { "id": "t1", "text": "確認 Day 3（12/22）晚餐口袋名單", "done": false },
-      { "id": "t2", "text": "查詢桃園機場 T2 P4 停車場信用卡免費停車優惠", "done": false },
-      { "id": "t3", "text": "確認倉敷川船漂流 09:20 報到憑證與當日集合位置", "done": false },
-      { "id": "t4", "text": "確認姬路城＋好古園、後樂園＋岡山城共通票價", "done": false },
-      { "id": "t5", "text": "下載離線地圖並將 Linkgoods 地圖加入書籤", "done": false }
+      {
+        "id": "t1",
+        "text": "確認 Day 3（12/22）晚餐口袋名單",
+        "done": false
+      },
+      {
+        "id": "t2",
+        "text": "查詢桃園機場 T2 P4 停車場信用卡免費停車優惠",
+        "done": false
+      },
+      {
+        "id": "t3",
+        "text": "確認倉敷川船漂流 09:20 報到憑證與當日集合位置",
+        "done": false
+      },
+      {
+        "id": "t4",
+        "text": "確認姬路城＋好古園、後樂園＋岡山城共通票價",
+        "done": false
+      },
+      {
+        "id": "t5",
+        "text": "下載離線地圖並將 Linkgoods 地圖加入書籤",
+        "done": false
+      }
     ],
     "pre": [
-      { "id": "p0", "text": "保留台灣虎航去程登機證（紙本／電子）兌換岡山高島屋、Bic Camera、倉敷長春藤廣場優惠", "done": false },
-      { "id": "p1", "text": "完成 Visit Japan Web（VJW）入境與海關申報截圖", "done": false },
-      { "id": "p2", "text": "開通日本漫遊／安裝並測試 eSIM", "done": false },
-      { "id": "p3", "text": "確認 Suica／ICOCA 餘額與海外回饋信用卡", "done": false },
-      { "id": "p4", "text": "列印或存好 VIA INN 岡山訂房確認單與機票明細", "done": false },
-      { "id": "p5", "text": "投保海外旅平險與不便險", "done": false }
+      {
+        "id": "p0",
+        "text": "保留台灣虎航去程登機證（紙本／電子）兌換岡山高島屋、Bic Camera、倉敷長春藤廣場優惠",
+        "done": false
+      },
+      {
+        "id": "p1",
+        "text": "完成 Visit Japan Web（VJW）入境與海關申報截圖",
+        "done": false
+      },
+      {
+        "id": "p2",
+        "text": "開通日本漫遊／安裝並測試 eSIM",
+        "done": false
+      },
+      {
+        "id": "p3",
+        "text": "確認 Suica／ICOCA 餘額與海外回饋信用卡",
+        "done": false
+      },
+      {
+        "id": "p4",
+        "text": "列印或存好 VIA INN 岡山訂房確認單與機票明細",
+        "done": false
+      },
+      {
+        "id": "p5",
+        "text": "投保海外旅平險與不便險",
+        "done": false
+      }
     ],
     "packing": [
-      { "id": "k1", "text": "護照正本（效期 6 個月以上）＆日幣現金", "done": false },
-      { "id": "k2", "text": "防風保暖大衣、發熱衣、圍巾、手套與毛帽", "done": false },
-      { "id": "k3", "text": "好穿脫保暖鞋＋厚襪（姬路城登天守閣需脫鞋）", "done": false },
-      { "id": "k4", "text": "行動電源（隨身攜帶勿托運）＆充電線", "done": false },
-      { "id": "k5", "text": "暖暖包、保濕乳液與護唇膏（冬季日本乾燥）", "done": false },
-      { "id": "k6", "text": "折疊購物袋與行李秤", "done": false }
+      {
+        "id": "k1",
+        "text": "護照正本（效期 6 個月以上）＆日幣現金",
+        "done": false
+      },
+      {
+        "id": "k2",
+        "text": "防風保暖大衣、發熱衣、圍巾、手套與毛帽",
+        "done": false
+      },
+      {
+        "id": "k3",
+        "text": "好穿脫保暖鞋＋厚襪（姬路城登天守閣需脫鞋）",
+        "done": false
+      },
+      {
+        "id": "k4",
+        "text": "行動電源（隨身攜帶勿托運）＆充電線",
+        "done": false
+      },
+      {
+        "id": "k5",
+        "text": "暖暖包、保濕乳液與護唇膏（冬季日本乾燥）",
+        "done": false
+      },
+      {
+        "id": "k6",
+        "text": "折疊購物袋與行李秤",
+        "done": false
+      }
     ]
   }
 }
