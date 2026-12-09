@@ -1,4 +1,4 @@
-const CACHE_NAME = 'okayama-trip-2026-v3';
+const CACHE_NAME = 'okayama-trip-2026-v4';
 const FONT_CACHE_NAME = 'okayama-trip-fonts-v1';
 
 const PRECACHE_ASSETS = [
