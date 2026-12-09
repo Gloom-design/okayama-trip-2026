@@ -1,0 +1,927 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T09:40:00+08:00",
+  "hero": {
+    "leftTag": "❄️ 2026.12.20 – 12.24（5天4夜）",
+    "rightTag": "sylvia & Max 專屬手冊",
+    "title": "岡山・姬路・倉敷 5日冬日小旅行",
+    "subtitle": "晴天之國冬日漫步 ☀️ 白鷺城・烏城・倉敷川舟・聖誕點燈一次收集",
+    "departureIso": "2026-12-20T11:10",
+    "departureBadge": "2026/12/20 11:10 起飛"
+  },
+  "flightsSection": {
+    "title": "航班與住宿資訊",
+    "badge": "台灣虎航直飛岡山",
+    "flights": [
+      {
+        "id": "fl_out",
+        "tag": "🛫 去程 12/20 (週日)",
+        "tagColor": "bg-coral",
+        "airline": "台灣虎航",
+        "fromCode": "TPE",
+        "fromName": "桃園機場 T1",
+        "fromTime": "11:10",
+        "fromTimeColor": "bg-washi",
+        "midLabel": "直飛",
+        "toCode": "OKJ",
+        "toName": "岡山機場",
+        "toTime": "14:35",
+        "toTimeColor": "bg-yamabuki",
+        "note": "🅿️ 停車轉乘：停桃園機場 T2 P4 停車場 → B2 連通門進美食街 → 搭機捷 A13 → A12 至第一航廈 1F。"
+      },
+      {
+        "id": "fl_ret",
+        "tag": "🛬 回程 12/24 (週四)",
+        "tagColor": "bg-wakatake",
+        "airline": "台灣虎航",
+        "fromCode": "OKJ",
+        "fromName": "岡山機場",
+        "fromTime": "17:55",
+        "fromTimeColor": "bg-washi",
+        "midLabel": "直飛",
+        "toCode": "TPE",
+        "toName": "桃園機場 T1",
+        "toTime": "20:00",
+        "toTimeColor": "bg-mizu",
+        "note": "🚗 返家動線：20:00–20:30 領行李出關 → 搭機捷回 T2 P4 停車場繳費取車 → 21:00–22:00 平安到家。"
+      }
+    ],
+    "hotels": [
+      {
+        "id": "ht_1",
+        "icon": "🏨",
+        "name": "VIA INN 岡山（ヴィアイン岡山）",
+        "badge": "連住 4 晚",
+        "badgeColor": "bg-wakatake",
+        "dates": "入住：2026/12/20 (日) 15:30 寄放行李｜退房：2026/12/24 (四)",
+        "note": "直結 JR 岡山車站中央改札口旁，搭新幹線往姬路、JR 往倉敷與機場巴士都超省力！",
+        "mapLabel": "開啟地圖",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=VIA+INN+Okayama"
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "id": "day_1",
+      "day": 1,
+      "isoDate": "2026-12-20",
+      "date": "12/20 (日)",
+      "shortTitle": "Day 1",
+      "theme": "抵達岡山・車站商圈逛街＆聖誕點燈",
+      "badgeColor": "bg-coral",
+      "events": [
+        {
+          "id": "d1_e1",
+          "time": "06:00 - 06:30",
+          "type": "起床",
+          "title": "家",
+          "note": "出發前最後確認護照、登機證與保暖衣物。"
+        },
+        {
+          "id": "d1_e2",
+          "time": "06:30 - 07:30",
+          "type": "前往機場",
+          "title": "家 → 桃園機場（第2航廈）",
+          "transport": "開車",
+          "maps": [
+            {
+              "label": "桃園機場 T2",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%BA%8C%E8%88%AA%E5%BB%88%20P4%E5%81%9C%E8%BB%8A%E5%A0%B4"
+            }
+          ]
+        },
+        {
+          "id": "d1_e3",
+          "time": "07:30 - 08:00",
+          "type": "繳費&轉車",
+          "title": "桃園機場第2航廈 P4 停車場 → 第一航廈",
+          "transport": "機場捷運",
+          "note": "從 B2 停車場連通門進入第二航廈 B2 美食街後，沿著機場捷運（Airport MRT）指標穿過美食街，即可看到機捷 A13 站的紫色入口大門，搭乘機場捷運（A13 → A12）抵達第一航廈 1F 為出入境大廳。"
+        },
+        {
+          "id": "d1_e4",
+          "time": "08:00 - 11:10",
+          "type": "候機&早午餐",
+          "title": "桃園機場（第1航廈）",
+          "note": "報到托運、過安檢並享用早午餐。"
+        },
+        {
+          "id": "d1_e5",
+          "time": "11:10 - 14:35",
+          "type": "登機",
+          "title": "桃園機場（第1航廈）→ 岡山機場",
+          "transport": "飛機",
+          "mustGo": true,
+          "note": "記得保留台灣虎航去程登機證，可兌換岡山高島屋、Bic Camera 等優惠！"
+        },
+        {
+          "id": "d1_e6",
+          "time": "14:35 - 15:00",
+          "type": "領行李出關",
+          "title": "岡山機場",
+          "maps": [
+            {
+              "label": "岡山機場",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF"
+            }
+          ]
+        },
+        {
+          "id": "d1_e7",
+          "time": "15:00 - 15:30",
+          "type": "轉車",
+          "title": "岡山機場 → VIA INN 岡山",
+          "transport": "利木津巴士",
+          "note": "搭乘機場巴士直達岡山車站西口。"
+        },
+        {
+          "id": "d1_e8",
+          "time": "15:30 - 16:00",
+          "type": "飯店寄放行李",
+          "title": "VIA INN 岡山",
+          "maps": [
+            {
+              "label": "VIA INN 岡山",
+              "url": "https://www.google.com/maps/search/?api=1&query=VIA%20INN%20Okayama"
+            }
+          ]
+        },
+        {
+          "id": "d1_e9",
+          "time": "16:00 - 17:30",
+          "type": "逛街",
+          "title": "Sheth 岡山店 / Sun Station Terrace 岡山 / 岡山一番街 / 岡山高島屋",
+          "transport": "步行",
+          "hasCoupon": true,
+          "maps": [
+            {
+              "label": "岡山高島屋",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E9%AB%98%E5%B3%B6%E5%B1%8B"
+            },
+            {
+              "label": "Sun Station Terrace",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%82%93%E3%81%99%E3%81%A6%E5%B2%A1%E5%B1%B1"
+            },
+            {
+              "label": "岡山一番街",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E4%B8%80%E7%95%AA%E8%A1%97"
+            }
+          ]
+        },
+        {
+          "id": "d1_e10",
+          "time": "17:30 - 18:30",
+          "type": "晚餐",
+          "title": "Toriyoshi",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "Toriyoshi 岡山",
+              "url": "https://www.google.com/maps/search/?api=1&query=Toriyoshi%20%E5%B2%A1%E5%B1%B1"
+            }
+          ]
+        },
+        {
+          "id": "d1_e11",
+          "time": "18:30 - 22:00",
+          "type": "逛街",
+          "title": "永旺夢樂城 / ガチャかぷ 岡山駅前店 / 唐吉訶德 / Bic Camera 岡山站前店",
+          "transport": "步行",
+          "hasCoupon": true,
+          "note": "順路欣賞西川綠道公園與岡山車站周邊聖誕點燈！",
+          "maps": [
+            {
+              "label": "AEON MALL 岡山",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%B2%A1%E5%B1%B1"
+            },
+            {
+              "label": "Bic Camera 岡山站前店",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%20%E5%B2%A1%E5%B1%B1%E9%A7%85%E5%89%8D%E5%BA%97"
+            },
+            {
+              "label": "唐吉訶德 岡山",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%20%E5%B2%A1%E5%B1%B1%E9%A7%85%E5%89%8D%E5%BA%97"
+            },
+            {
+              "label": "西川綠道公園",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E5%B7%9D%E7%B7%91%E9%81%93%E5%85%AC%E5%9C%92"
+            }
+          ]
+        },
+        {
+          "id": "d1_e12",
+          "time": "22:30 - 24:00",
+          "type": "休息",
+          "title": "VIA INN 岡山",
+          "note": "早點休息，明天搭乘新幹線衝姬路！"
+        }
+      ]
+    },
+    {
+      "id": "day_2",
+      "day": 2,
+      "isoDate": "2026-12-21",
+      "date": "12/21 (一)",
+      "shortTitle": "Day 2",
+      "theme": "世界遺產姬路城・好古園＆聖誕市集點燈",
+      "badgeColor": "bg-mizu",
+      "events": [
+        {
+          "id": "d2_e1",
+          "time": "07:30 - 08:30",
+          "type": "起床",
+          "title": "VIA INN 岡山"
+        },
+        {
+          "id": "d2_e2",
+          "time": "08:30 - 09:00",
+          "type": "轉車",
+          "title": "JR 岡山車站 → JR 姬路站（新幹線約 20 分鐘）",
+          "transport": "新幹線",
+          "maps": [
+            {
+              "label": "JR 姬路站",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%A7%AB%E8%B7%AF%E9%A7%85"
+            }
+          ]
+        },
+        {
+          "id": "d2_e3",
+          "time": "09:00 - 10:00",
+          "type": "景點",
+          "title": "播磨國總社 射楯兵主神社 → 姬路護國神社",
+          "transport": "步行",
+          "note": "出站直奔參拜、領御朱印。",
+          "maps": [
+            {
+              "label": "播磨國總社",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E6%92%AD%E7%A3%A8%E5%9B%BD%E7%B7%8F%E7%A4%BE%20%E5%B0%84%E6%A5%AF%E5%85%B5%E4%B8%BB%E7%A5%9E%E7%A4%BE"
+            },
+            {
+              "label": "姬路護國神社",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%A7%AB%E8%B7%AF%E8%AD%B7%E5%9B%BD%E7%A5%9E%E7%A4%BE"
+            }
+          ]
+        },
+        {
+          "id": "d2_e4",
+          "time": "10:00 - 11:15",
+          "type": "景點",
+          "title": "姬路市立動物園",
+          "transport": "步行",
+          "note": "緊鄰護國神社，順路輕鬆逛，園內可拍到獨特角度的姬路城。",
+          "maps": [
+            {
+              "label": "姬路市立動物園",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%A7%AB%E8%B7%AF%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92"
+            }
+          ]
+        },
+        {
+          "id": "d2_e5",
+          "time": "11:15 - 12:15",
+          "type": "午餐",
+          "title": "Tamagoya",
+          "transport": "步行",
+          "note": "11:00 開門，避開尖峰吃生雞蛋拌飯／星鰻料理。",
+          "maps": [
+            {
+              "label": "たまごや 姬路",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%BE%E3%81%94%E3%82%84%20%E5%A7%AB%E8%B7%AF"
+            }
+          ]
+        },
+        {
+          "id": "d2_e6",
+          "time": "12:15 - 14:30",
+          "type": "景點",
+          "title": "姬路城",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "氣溫最暖和時段登天守閣、西之丸長廊；建議購買「姬路城＋好古園」共通券。",
+          "maps": [
+            {
+              "label": "姬路城",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%A7%AB%E8%B7%AF%E5%9F%8E"
+            }
+          ]
+        },
+        {
+          "id": "d2_e7",
+          "time": "14:30 - 15:50",
+          "type": "景點",
+          "title": "好古園",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "趁冬日日落前欣賞日式庭園，16:30 截止入園。",
+          "maps": [
+            {
+              "label": "好古園",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E5%8F%A4%E5%9C%92%20%E5%A7%AB%E8%B7%AF"
+            }
+          ]
+        },
+        {
+          "id": "d2_e8",
+          "time": "15:50 - 17:00",
+          "type": "景點",
+          "title": "大手前公園「姬路聖誕市集」",
+          "transport": "步行",
+          "note": "16:00 開市，買熱食等待 16:56 日落。",
+          "maps": [
+            {
+              "label": "大手前公園",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%89%8B%E5%89%8D%E5%85%AC%E5%9C%92%20%E5%A7%AB%E8%B7%AF"
+            }
+          ]
+        },
+        {
+          "id": "d2_e9",
+          "time": "17:00 - 18:15",
+          "type": "景點",
+          "title": "姬路城點燈「あたら夜」→ 沿大手前通燈海走回車站",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "姬路城 櫻門橋、Sannomaru Square 三之丸廣場 → 沿 Otemae street（大手前通）燈海散步回車站。",
+          "maps": [
+            {
+              "label": "三之丸廣場",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%A7%AB%E8%B7%AF%E5%9F%8E%20%E4%B8%89%E3%81%AE%E4%B8%B8%E5%BA%83%E5%A0%B4"
+            }
+          ]
+        },
+        {
+          "id": "d2_e10",
+          "time": "18:15 - 19:00",
+          "type": "景點",
+          "title": "姫路駅北にぎわい交流広場聖誕燈飾 → Festa Building／Piole 姬路",
+          "transport": "步行",
+          "note": "欣賞站前聖誕燈飾並採買伴手禮。",
+          "maps": [
+            {
+              "label": "Piole 姬路",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%94%E3%82%AA%E3%83%AC%E5%A7%AB%E8%B7%AF"
+            }
+          ]
+        },
+        {
+          "id": "d2_e11",
+          "time": "19:00 - 20:30",
+          "type": "晚餐",
+          "title": "Festa Building",
+          "transport": "步行",
+          "note": "1 樓姬路暖簾街或館內餐廳用餐，飯後步行進站。",
+          "maps": [
+            {
+              "label": "Festa Building",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF%E3%83%93%E3%83%AB%20%E5%A7%AB%E8%B7%AF"
+            }
+          ]
+        },
+        {
+          "id": "d2_e12",
+          "time": "20:30 - 21:00",
+          "type": "轉車",
+          "title": "JR 姬路站 → JR 岡山車站（新幹線約 20 分鐘）",
+          "transport": "新幹線"
+        },
+        {
+          "id": "d2_e13",
+          "time": "21:00 - 24:00",
+          "type": "休息",
+          "title": "VIA INN 岡山"
+        }
+      ]
+    },
+    {
+      "id": "day_3",
+      "day": 3,
+      "isoDate": "2026-12-22",
+      "date": "12/22 (二)",
+      "shortTitle": "Day 3",
+      "theme": "吉備路桃太郎神社・後樂園＆烏城",
+      "badgeColor": "bg-wakatake",
+      "events": [
+        {
+          "id": "d3_e1",
+          "time": "07:30 - 08:00",
+          "type": "起床",
+          "title": "VIA INN 岡山"
+        },
+        {
+          "id": "d3_e2",
+          "time": "08:00 - 08:30",
+          "type": "轉車",
+          "title": "VIA INN 岡山 → 吉備津彥神社",
+          "transport": "JR電車",
+          "note": "搭 JR 桃太郎線至「備前一宮站」步行約 3 分鐘。"
+        },
+        {
+          "id": "d3_e3",
+          "time": "08:30 - 09:00",
+          "type": "景點",
+          "title": "吉備津彥神社",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "吉備津彥神社",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E5%82%99%E6%B4%A5%E5%BD%A6%E7%A5%9E%E7%A4%BE"
+            }
+          ]
+        },
+        {
+          "id": "d3_e4",
+          "time": "09:00 - 09:30",
+          "type": "轉車",
+          "title": "吉備津彥神社 → 吉備津神社",
+          "transport": "JR電車",
+          "note": "搭 JR 桃太郎線往下一站「吉備津站」步行約 10 分鐘。"
+        },
+        {
+          "id": "d3_e5",
+          "time": "09:30 - 10:00",
+          "type": "景點",
+          "title": "吉備津神社",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "必看國寶本殿與近 400 公尺木造長廊。",
+          "maps": [
+            {
+              "label": "吉備津神社",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E5%82%99%E6%B4%A5%E7%A5%9E%E7%A4%BE"
+            }
+          ]
+        },
+        {
+          "id": "d3_e6",
+          "time": "10:00 - 11:00",
+          "type": "轉車",
+          "title": "吉備津神社 → 麵酒一照庵 岡山本店",
+          "transport": "JR電車"
+        },
+        {
+          "id": "d3_e7",
+          "time": "11:00 - 12:00",
+          "type": "午餐",
+          "title": "麵酒一照庵 岡山本店",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "麵酒一照庵 岡山本店",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E9%85%92%E4%B8%80%E7%85%A7%E5%BA%B5%20%E5%B2%A1%E5%B1%B1%E6%9C%AC%E5%BA%97"
+            }
+          ]
+        },
+        {
+          "id": "d3_e8",
+          "time": "12:00 - 13:00",
+          "type": "景點",
+          "title": "岡山神社",
+          "transport": "路面電車",
+          "maps": [
+            {
+              "label": "岡山神社",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E7%A5%9E%E7%A4%BE"
+            }
+          ]
+        },
+        {
+          "id": "d3_e9",
+          "time": "13:00 - 14:30",
+          "type": "景點",
+          "title": "岡山後樂園",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "日本三大名園之一，建議購買「後樂園＋岡山城」共通票（800 日圓）。",
+          "maps": [
+            {
+              "label": "岡山後樂園",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E5%BE%8C%E6%A5%BD%E5%9C%92"
+            }
+          ]
+        },
+        {
+          "id": "d3_e10",
+          "time": "14:30 - 15:30",
+          "type": "景點",
+          "title": "岡山城",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "走月見橋直達漆黑「烏城」，營業至 17:30（最後入館 17:00）。",
+          "maps": [
+            {
+              "label": "岡山城",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E5%9F%8E"
+            }
+          ]
+        },
+        {
+          "id": "d3_e11",
+          "time": "15:30 - 16:30",
+          "type": "下午茶",
+          "title": "Frurela",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "Frurela 岡山",
+              "url": "https://www.google.com/maps/search/?api=1&query=Frurela%20%E5%B2%A1%E5%B1%B1"
+            }
+          ]
+        },
+        {
+          "id": "d3_e12",
+          "time": "16:30 - 17:30",
+          "type": "景點",
+          "title": "晴天國度岡山地方特產館 / BEAMS 岡山 / THE NORTH FACE CRED 岡山店",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "晴天國度岡山特產館",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E6%99%B4%E3%82%8C%E3%81%AE%E5%9B%BD%E3%81%8A%E3%81%8B%E3%82%84%E3%81%BE%E9%A4%A8"
+            },
+            {
+              "label": "CRED 岡山",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%AC%E3%83%89%E5%B2%A1%E5%B1%B1"
+            }
+          ]
+        },
+        {
+          "id": "d3_e13",
+          "time": "17:30 - 18:30",
+          "type": "晚餐",
+          "title": "*未定*",
+          "note": "可依當天胃口在表町商店街或天滿屋周邊彈性挑選！"
+        },
+        {
+          "id": "d3_e14",
+          "time": "18:30 - 20:00",
+          "type": "逛街",
+          "title": "天滿屋 岡山本店",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "天滿屋 岡山本店",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E6%BA%80%E5%B1%8B%20%E5%B2%A1%E5%B1%B1%E6%9C%AC%E5%BA%97"
+            }
+          ]
+        },
+        {
+          "id": "d3_e15",
+          "time": "20:00 - 21:00",
+          "type": "轉車",
+          "title": "天滿屋 岡山本店 → VIA INN 岡山",
+          "transport": "路面電車"
+        },
+        {
+          "id": "d3_e16",
+          "time": "21:00 - 24:00",
+          "type": "休息",
+          "title": "VIA INN 岡山"
+        }
+      ]
+    },
+    {
+      "id": "day_4",
+      "day": 4,
+      "isoDate": "2026-12-23",
+      "date": "12/23 (三)",
+      "shortTitle": "Day 4",
+      "theme": "倉敷川船漂流・白壁老街＆光之道路",
+      "badgeColor": "bg-yamabuki",
+      "events": [
+        {
+          "id": "d4_e1",
+          "time": "08:00 - 08:30",
+          "type": "起床",
+          "title": "VIA INN 岡山"
+        },
+        {
+          "id": "d4_e2",
+          "time": "08:30 - 09:00",
+          "type": "轉車",
+          "title": "VIA INN 岡山 → 倉敷川船漂流",
+          "transport": "JR電車",
+          "note": "搭 JR 山陽本線約 17 分鐘至倉敷站再步行前往美觀地區。"
+        },
+        {
+          "id": "d4_e3",
+          "time": "09:00 - 09:45",
+          "type": "景點",
+          "title": "倉敷川船漂流（09:20 前報到／09:30 開始）",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "記得準時於 09:20 前至乘船處報到！",
+          "maps": [
+            {
+              "label": "倉敷川船乘船處",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E3%81%97%E3%81%8D%E5%B7%9D%E8%88%9F%E6%B5%81%E3%81%97"
+            }
+          ]
+        },
+        {
+          "id": "d4_e4",
+          "time": "09:45 - 11:30",
+          "type": "景點",
+          "title": "倉敷川船漂流 → 倉敷館觀光案內所 → Kurashiki Sandwich Kitchen",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "倉敷館觀光案內所",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E9%A4%A8%E8%A6%B3%E5%85%89%E6%A1%88%E5%86%85%E6%89%80"
+            }
+          ]
+        },
+        {
+          "id": "d4_e5",
+          "time": "11:30 - 12:00",
+          "type": "午餐",
+          "title": "Kurashiki Sandwich Kitchen",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "Kurashiki Sandwich Kitchen",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kurashiki%20Sandwich%20Kitchen"
+            }
+          ]
+        },
+        {
+          "id": "d4_e6",
+          "time": "13:00 - 14:00",
+          "type": "景點",
+          "title": "阿智神社 / 倉敷總鎮守",
+          "transport": "步行",
+          "note": "登上鶴形山頂俯瞰美觀地區，留意超人氣蕾絲「花纏守」。",
+          "maps": [
+            {
+              "label": "阿智神社",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%99%BA%E7%A5%9E%E7%A4%BE%20%E5%80%89%E6%95%B7"
+            }
+          ]
+        },
+        {
+          "id": "d4_e7",
+          "time": "14:00 - 16:45",
+          "type": "逛街",
+          "title": "Kurashiki Denim Street / 倉敷長春藤廣場酒店",
+          "transport": "步行",
+          "mustGo": true,
+          "hasCoupon": true,
+          "note": "漫步牛仔褲街與紅磚長春藤廣場（可出示虎航登機證領取紀念品優惠）。",
+          "maps": [
+            {
+              "label": "倉敷牛仔街",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%83%87%E3%83%8B%E3%83%A0%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88"
+            },
+            {
+              "label": "倉敷長春藤廣場",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2"
+            }
+          ]
+        },
+        {
+          "id": "d4_e8",
+          "time": "16:45 - 18:00",
+          "type": "晚餐",
+          "title": "名代炸豬排 Kappa",
+          "transport": "步行",
+          "note": "營業時間：11:20–14:00 / 17:00–19:30，建議提早排隊。",
+          "maps": [
+            {
+              "label": "名代炸豬排 Kappa",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E4%BB%A3%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%20%E3%81%8B%E3%81%A3%E3%81%B1%20%E5%80%89%E6%95%B7"
+            }
+          ]
+        },
+        {
+          "id": "d4_e9",
+          "time": "18:00 - 20:40",
+          "type": "景點",
+          "title": "倉敷未來公園（倉敷光之道路）",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "約 15 萬顆 LED 冬季燈海，點燈時段 17:00–21:00。",
+          "extraLink": {
+            "label": "✨ 活動資訊頁",
+            "url": "https://todolist-japan.com/zh/kurashiki-kirameki-no-michi/"
+          },
+          "maps": [
+            {
+              "label": "倉敷未來公園",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%81%BF%E3%82%89%E3%81%84%E5%85%AC%E5%9C%92"
+            }
+          ]
+        },
+        {
+          "id": "d4_e10",
+          "time": "20:40 - 21:00",
+          "type": "轉車",
+          "title": "倉敷未來公園 → VIA INN 岡山",
+          "transport": "JR電車"
+        },
+        {
+          "id": "d4_e11",
+          "time": "21:00 - 24:00",
+          "type": "休息",
+          "title": "VIA INN 岡山",
+          "note": "整理行李，迎接平安夜返程！"
+        }
+      ]
+    },
+    {
+      "id": "day_5",
+      "day": 5,
+      "isoDate": "2026-12-24",
+      "date": "12/24 (四)",
+      "shortTitle": "Day 5",
+      "theme": "岡山一番街最後補貨・平安夜返家",
+      "badgeColor": "bg-coral",
+      "events": [
+        {
+          "id": "d5_e1",
+          "time": "09:00 - 10:00",
+          "type": "起床",
+          "title": "VIA INN 岡山",
+          "note": "退房並可先寄放行李於櫃檯。"
+        },
+        {
+          "id": "d5_e2",
+          "time": "10:00 - 13:00",
+          "type": "午餐",
+          "title": "岡山一番街",
+          "transport": "步行",
+          "note": "車站地下街最後採買藥妝、伴手禮並悠閒吃午餐。",
+          "maps": [
+            {
+              "label": "岡山一番街",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E4%B8%80%E7%95%AA%E8%A1%97"
+            }
+          ]
+        },
+        {
+          "id": "d5_e3",
+          "time": "13:30 - 14:00",
+          "type": "轉車",
+          "title": "VIA INN 岡山 → 岡山機場",
+          "transport": "利木津巴士",
+          "note": "由岡山站西口搭乘機場利木津巴士前往岡山機場。"
+        },
+        {
+          "id": "d5_e4",
+          "time": "14:00 - 17:55",
+          "type": "候機",
+          "title": "岡山機場",
+          "maps": [
+            {
+              "label": "岡山機場",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E6%A1%83%E5%A4%AA%E9%83%8E%E7%A9%BA%E6%B8%AF"
+            }
+          ]
+        },
+        {
+          "id": "d5_e5",
+          "time": "17:55 - 20:00",
+          "type": "登機",
+          "title": "岡山機場 → 抵達桃園機場（第1航廈）",
+          "transport": "飛機"
+        },
+        {
+          "id": "d5_e6",
+          "time": "20:00 - 20:30",
+          "type": "領行李出關",
+          "title": "桃園機場（第1航廈）"
+        },
+        {
+          "id": "d5_e7",
+          "time": "20:30 - 21:00",
+          "type": "繳費&轉車",
+          "title": "桃園機場（第1航廈）→ 桃園機場第2航廈 P4 停車場",
+          "transport": "機場捷運"
+        },
+        {
+          "id": "d5_e8",
+          "time": "21:00 - 22:00",
+          "type": "回家",
+          "title": "家",
+          "transport": "開車",
+          "note": "平安夜快樂！滿載回憶回家 🎄"
+        }
+      ]
+    }
+  ],
+  "mapsOverview": {
+    "sectionTitle": "Google Maps 路線總覽",
+    "badge": "已整理好 5 天路線",
+    "cardTitle": "sylvia & Max｜5日行程地圖清單（LINKGOODS）",
+    "description": "收錄 12/20～12/24 每天的 Google Maps 完整路線連結，出門在外直接點開一鍵導航，上方時間軸內各景點也皆附上獨立地圖按鈕。",
+    "buttonLabel": "🧭 開啟 Linkgoods 地圖總覽",
+    "url": "https://linkgoods.com/gloomax"
+  },
+  "coupons": {
+    "badge": "岡山桃出新花漾",
+    "bannerTag": "✈️ 下機別丟！登機證就是優惠券",
+    "bannerText": "出示台灣虎航岡山線登機證（紙本或電子皆可）即可享合作店家優惠！",
+    "officialLabel": "開啟虎航官方優惠頁",
+    "officialUrl": "https://static.tigerairtw.com/www/events/2611OKJ/discount.html#sec9aAnchor",
+    "usedMap": {},
+    "mustUse": [
+      {
+        "id": "takashimaya",
+        "name": "岡山高島屋",
+        "schedule": "Day 1｜16:00–17:30 逛街順路",
+        "category": "🎁 紀念品優惠",
+        "tagBg": "bg-wakatake",
+        "url": "https://www.takashimaya.co.jp/okayama/"
+      },
+      {
+        "id": "biccamera",
+        "name": "Bic Camera 岡山站前店",
+        "schedule": "Day 1｜18:30–22:00 逛街順路",
+        "category": "🏷️ 折扣優惠",
+        "tagBg": "bg-mizu",
+        "url": "https://www.biccamera.com/bc/i/shop/shoplist/shop102.jsp"
+      },
+      {
+        "id": "ivysquare",
+        "name": "倉敷長春藤廣場酒店",
+        "schedule": "Day 4｜14:00–16:45 逛街順路",
+        "category": "🎁 紀念品優惠",
+        "tagBg": "bg-wakatake",
+        "url": "https://www.ivysquare.co.jp/"
+      }
+    ],
+    "categories": {
+      "food": {
+        "label": "美食優惠",
+        "pdfTitle": "開啟官方《登機證優惠-美食.pdf》",
+        "pdfUrl": "https://static.tigerairtw.com/www/events/2611OKJ/%E7%99%BB%E6%A9%9F%E8%AD%89%E5%84%AA%E6%83%A0-%E7%BE%8E%E9%A3%9F.pdf",
+        "accentBg": "bg-coral",
+        "shops": [
+          { "id": "cf_1", "name": "からふね屋咖啡 Karafuneya", "url": "https://karafuneya.jp" },
+          { "id": "cf_2", "name": "炸牛排京都勝牛", "url": "https://gyukatsu-kyotokatsugyu.com/" },
+          { "id": "cf_3", "name": "食堂園", "url": "https://shokudoen-okayama.com" },
+          { "id": "cf_4", "name": "八之子本舖", "url": "https://www.hachinokohonpo.co.jp" },
+          { "id": "cf_5", "name": "櫻室町", "url": "https://sakuramuromachi.co.jp/" },
+          { "id": "cf_6", "name": "牛窗青島", "url": "https://ushimado-aoshima.com/" },
+          { "id": "cf_7", "name": "Kakky's Bar", "url": "https://kakkysbar.com/" },
+          { "id": "cf_8", "name": "美作農園採果", "url": "https://mimaen.co.jp/cn/fruitpicking/" }
+        ]
+      },
+      "discount": {
+        "label": "折扣優惠",
+        "pdfTitle": "開啟官方《登機證優惠-折扣.pdf》",
+        "pdfUrl": "https://static.tigerairtw.com/www/events/2611OKJ/%E7%99%BB%E6%A9%9F%E8%AD%89%E5%84%AA%E6%83%A0-%E6%8A%98%E6%89%A3.pdf",
+        "accentBg": "bg-mizu",
+        "shops": [
+          { "id": "cd_1", "name": "Bic Camera 岡山站前店", "url": "https://www.biccamera.com/bc/i/shop/shoplist/shop102.jsp", "highlight": "Day 1 順路必用" },
+          { "id": "cd_2", "name": "格蘭比亞岡山飯店", "url": "https://www.granvia-oka.co.jp/" },
+          { "id": "cd_3", "name": "獨步館", "url": "https://www.doppokan.jp/" },
+          { "id": "cd_4", "name": "招財貓美術館", "url": "http://www.manekineko-m.jp" },
+          { "id": "cd_5", "name": "平成租車", "url": "https://www.heisei-car.jp/" },
+          { "id": "cd_6", "name": "菊池酒造", "url": "https://kikuchishuzo.co.jp/" },
+          { "id": "cd_7", "name": "白桃", "url": "https://www.hakutou.jp/" },
+          { "id": "cd_8", "name": "真庭觀光", "url": "https://www.maniwa.or.jp/tw/" }
+        ]
+      },
+      "souvenir": {
+        "label": "紀念品優惠",
+        "pdfTitle": "開啟官方《登機證優惠-紀念品.pdf》",
+        "pdfUrl": "https://static.tigerairtw.com/www/events/2611OKJ/%E7%99%BB%E6%A9%9F%E8%AD%89%E5%84%AA%E6%83%A0-%E7%B4%80%E5%BF%B5%E5%93%81.pdf",
+        "accentBg": "bg-wakatake",
+        "shops": [
+          { "id": "cs_1", "name": "岡山高島屋", "url": "https://www.takashimaya.co.jp/okayama/", "highlight": "Day 1 順路必用" },
+          { "id": "cs_2", "name": "倉敷長春藤廣場酒店", "url": "https://www.ivysquare.co.jp/", "highlight": "Day 4 順路必用" },
+          { "id": "cs_3", "name": "大原美術館", "url": "https://www.ohara.or.jp/" },
+          { "id": "cs_4", "name": "岡山觀光巴士一日遊", "url": "https://www.rsk.co.jp/special/okayama_bus_tour/zh-tw/" },
+          { "id": "cs_5", "name": "兒島牛仔褲／Flat 疊緣", "url": "https://flat-kojimaberi.com/" },
+          { "id": "cs_6", "name": "瀨戶內兒島飯店", "url": "https://www.setouchi-kojima-hotel.jp/" },
+          { "id": "cs_7", "name": "酒一筋", "url": "https://www.sakehitosuji.co.jp/" }
+        ]
+      }
+    }
+  },
+  "checklists": {
+    "todo": [
+      { "id": "t1", "text": "確認 Day 3（12/22）晚餐口袋名單", "done": false },
+      { "id": "t2", "text": "查詢桃園機場 T2 P4 停車場信用卡免費停車優惠", "done": false },
+      { "id": "t3", "text": "確認倉敷川船漂流 09:20 報到憑證與當日集合位置", "done": false },
+      { "id": "t4", "text": "確認姬路城＋好古園、後樂園＋岡山城共通票價", "done": false },
+      { "id": "t5", "text": "下載離線地圖並將 Linkgoods 地圖加入書籤", "done": false }
+    ],
+    "pre": [
+      { "id": "p0", "text": "保留台灣虎航去程登機證（紙本／電子）兌換岡山高島屋、Bic Camera、倉敷長春藤廣場優惠", "done": false },
+      { "id": "p1", "text": "完成 Visit Japan Web（VJW）入境與海關申報截圖", "done": false },
+      { "id": "p2", "text": "開通日本漫遊／安裝並測試 eSIM", "done": false },
+      { "id": "p3", "text": "確認 Suica／ICOCA 餘額與海外回饋信用卡", "done": false },
+      { "id": "p4", "text": "列印或存好 VIA INN 岡山訂房確認單與機票明細", "done": false },
+      { "id": "p5", "text": "投保海外旅平險與不便險", "done": false }
+    ],
+    "packing": [
+      { "id": "k1", "text": "護照正本（效期 6 個月以上）＆日幣現金", "done": false },
+      { "id": "k2", "text": "防風保暖大衣、發熱衣、圍巾、手套與毛帽", "done": false },
+      { "id": "k3", "text": "好穿脫保暖鞋＋厚襪（姬路城登天守閣需脫鞋）", "done": false },
+      { "id": "k4", "text": "行動電源（隨身攜帶勿托運）＆充電線", "done": false },
+      { "id": "k5", "text": "暖暖包、保濕乳液與護唇膏（冬季日本乾燥）", "done": false },
+      { "id": "k6", "text": "折疊購物袋與行李秤", "done": false }
+    ]
+  }
+}

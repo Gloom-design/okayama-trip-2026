@@ -1,9 +1,10 @@
-const CACHE_NAME = 'okayama-trip-2026-v2';
+const CACHE_NAME = 'okayama-trip-2026-v3';
 const FONT_CACHE_NAME = 'okayama-trip-fonts-v1';
 
 const PRECACHE_ASSETS = [
   './',
   './index.html',
+  './trip-data.json',
   './manifest.json',
   './icon.svg',
   './favicon.png',
@@ -67,7 +68,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 僅快取同源靜態檔案與頁面導覽
+  // GitHub API (api.github.com) 等跨網域請求不攔截，確保即時線上讀寫零快取干擾
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === 'navigate') {
