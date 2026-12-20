@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:49:40.780Z",
+  "updatedAt": "2026-12-20T17:08:09.371Z",
   "hero": {
     "leftTag": "❄️ 2026.12.20 – 12.24（5天4夜）",
     "rightTag": "sylvia & Max 專屬手冊",
@@ -398,6 +398,153 @@
       ]
     },
     {
+      "id": "day_4",
+      "day": 4,
+      "isoDate": "2026-12-23",
+      "date": "12/23 (三)",
+      "shortTitle": "Day 4",
+      "theme": "倉敷川船漂流・白壁老街＆光之道路",
+      "badgeColor": "bg-yamabuki",
+      "events": [
+        {
+          "id": "d4_e1",
+          "time": "08:00 - 08:30",
+          "type": "起床",
+          "title": "VIA INN 岡山"
+        },
+        {
+          "id": "d4_e2",
+          "time": "08:30 - 09:00",
+          "type": "轉車",
+          "title": "VIA INN 岡山 → 倉敷川船漂流",
+          "transport": "JR電車",
+          "note": "搭 JR 山陽本線約 17 分鐘至倉敷站再步行前往美觀地區。"
+        },
+        {
+          "id": "d4_e3",
+          "time": "09:00 - 09:45",
+          "type": "景點",
+          "title": "倉敷川船漂流（09:20 前報到／09:30 開始）",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "記得準時於 09:20 前至乘船處報到！",
+          "maps": [
+            {
+              "label": "倉敷川船乘船處",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E3%81%97%E3%81%8D%E5%B7%9D%E8%88%9F%E6%B5%81%E3%81%97"
+            }
+          ]
+        },
+        {
+          "id": "d4_e4",
+          "time": "09:45 - 11:30",
+          "type": "景點",
+          "title": "倉敷川船漂流 → 倉敷館觀光案內所 → Kurashiki Sandwich Kitchen",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "倉敷館觀光案內所",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E9%A4%A8%E8%A6%B3%E5%85%89%E6%A1%88%E5%86%85%E6%89%80"
+            }
+          ]
+        },
+        {
+          "id": "d4_e5",
+          "time": "11:30 - 12:00",
+          "type": "午餐",
+          "title": "Kurashiki Sandwich Kitchen",
+          "transport": "步行",
+          "maps": [
+            {
+              "label": "Kurashiki Sandwich Kitchen",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kurashiki%20Sandwich%20Kitchen"
+            }
+          ]
+        },
+        {
+          "id": "d4_e6",
+          "time": "13:00 - 14:00",
+          "type": "景點",
+          "title": "阿智神社 / 倉敷總鎮守",
+          "transport": "步行",
+          "note": "登上鶴形山頂俯瞰美觀地區，留意超人氣蕾絲「花纏守」。",
+          "maps": [
+            {
+              "label": "阿智神社",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%99%BA%E7%A5%9E%E7%A4%BE%20%E5%80%89%E6%95%B7"
+            }
+          ]
+        },
+        {
+          "id": "d4_e7",
+          "time": "14:00 - 16:45",
+          "type": "逛街",
+          "title": "Kurashiki Denim Street / 倉敷長春藤廣場酒店",
+          "transport": "步行",
+          "mustGo": true,
+          "hasCoupon": true,
+          "note": "漫步牛仔褲街與紅磚長春藤廣場（可出示虎航登機證領取紀念品優惠）。",
+          "maps": [
+            {
+              "label": "倉敷牛仔街",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%83%87%E3%83%8B%E3%83%A0%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88"
+            },
+            {
+              "label": "倉敷長春藤廣場",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2"
+            }
+          ]
+        },
+        {
+          "id": "d4_e8",
+          "time": "16:45 - 18:00",
+          "type": "晚餐",
+          "title": "名代炸豬排 Kappa",
+          "transport": "步行",
+          "note": "營業時間：11:20–14:00 / 17:00–19:30，建議提早排隊。",
+          "maps": [
+            {
+              "label": "名代炸豬排 Kappa",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E4%BB%A3%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%20%E3%81%8B%E3%81%A3%E3%81%B1%20%E5%80%89%E6%95%B7"
+            }
+          ]
+        },
+        {
+          "id": "d4_e9",
+          "time": "18:00 - 20:40",
+          "type": "景點",
+          "title": "倉敷未來公園（倉敷光之道路）",
+          "transport": "步行",
+          "mustGo": true,
+          "note": "約 15 萬顆 LED 冬季燈海，點燈時段 17:00–21:00。",
+          "extraLink": {
+            "label": "✨ 活動資訊頁",
+            "url": "https://todolist-japan.com/zh/kurashiki-kirameki-no-michi/"
+          },
+          "maps": [
+            {
+              "label": "倉敷未來公園",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%81%BF%E3%82%89%E3%81%84%E5%85%AC%E5%9C%92"
+            }
+          ]
+        },
+        {
+          "id": "d4_e10",
+          "time": "20:40 - 21:00",
+          "type": "轉車",
+          "title": "倉敷未來公園 → VIA INN 岡山",
+          "transport": "JR電車"
+        },
+        {
+          "id": "d4_e11",
+          "time": "21:00 - 24:00",
+          "type": "休息",
+          "title": "VIA INN 岡山",
+          "note": "整理行李，迎接平安夜返程！"
+        }
+      ]
+    },
+    {
       "id": "day_3",
       "day": 3,
       "isoDate": "2026-12-22",
@@ -581,153 +728,6 @@
           "time": "21:00 - 24:00",
           "type": "休息",
           "title": "VIA INN 岡山"
-        }
-      ]
-    },
-    {
-      "id": "day_4",
-      "day": 4,
-      "isoDate": "2026-12-23",
-      "date": "12/23 (三)",
-      "shortTitle": "Day 4",
-      "theme": "倉敷川船漂流・白壁老街＆光之道路",
-      "badgeColor": "bg-yamabuki",
-      "events": [
-        {
-          "id": "d4_e1",
-          "time": "08:00 - 08:30",
-          "type": "起床",
-          "title": "VIA INN 岡山"
-        },
-        {
-          "id": "d4_e2",
-          "time": "08:30 - 09:00",
-          "type": "轉車",
-          "title": "VIA INN 岡山 → 倉敷川船漂流",
-          "transport": "JR電車",
-          "note": "搭 JR 山陽本線約 17 分鐘至倉敷站再步行前往美觀地區。"
-        },
-        {
-          "id": "d4_e3",
-          "time": "09:00 - 09:45",
-          "type": "景點",
-          "title": "倉敷川船漂流（09:20 前報到／09:30 開始）",
-          "transport": "步行",
-          "mustGo": true,
-          "note": "記得準時於 09:20 前至乘船處報到！",
-          "maps": [
-            {
-              "label": "倉敷川船乘船處",
-              "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E3%81%97%E3%81%8D%E5%B7%9D%E8%88%9F%E6%B5%81%E3%81%97"
-            }
-          ]
-        },
-        {
-          "id": "d4_e4",
-          "time": "09:45 - 11:30",
-          "type": "景點",
-          "title": "倉敷川船漂流 → 倉敷館觀光案內所 → Kurashiki Sandwich Kitchen",
-          "transport": "步行",
-          "maps": [
-            {
-              "label": "倉敷館觀光案內所",
-              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E9%A4%A8%E8%A6%B3%E5%85%89%E6%A1%88%E5%86%85%E6%89%80"
-            }
-          ]
-        },
-        {
-          "id": "d4_e5",
-          "time": "11:30 - 12:00",
-          "type": "午餐",
-          "title": "Kurashiki Sandwich Kitchen",
-          "transport": "步行",
-          "maps": [
-            {
-              "label": "Kurashiki Sandwich Kitchen",
-              "url": "https://www.google.com/maps/search/?api=1&query=Kurashiki%20Sandwich%20Kitchen"
-            }
-          ]
-        },
-        {
-          "id": "d4_e6",
-          "time": "13:00 - 14:00",
-          "type": "景點",
-          "title": "阿智神社 / 倉敷總鎮守",
-          "transport": "步行",
-          "note": "登上鶴形山頂俯瞰美觀地區，留意超人氣蕾絲「花纏守」。",
-          "maps": [
-            {
-              "label": "阿智神社",
-              "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%99%BA%E7%A5%9E%E7%A4%BE%20%E5%80%89%E6%95%B7"
-            }
-          ]
-        },
-        {
-          "id": "d4_e7",
-          "time": "14:00 - 16:45",
-          "type": "逛街",
-          "title": "Kurashiki Denim Street / 倉敷長春藤廣場酒店",
-          "transport": "步行",
-          "mustGo": true,
-          "hasCoupon": true,
-          "note": "漫步牛仔褲街與紅磚長春藤廣場（可出示虎航登機證領取紀念品優惠）。",
-          "maps": [
-            {
-              "label": "倉敷牛仔街",
-              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%83%87%E3%83%8B%E3%83%A0%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88"
-            },
-            {
-              "label": "倉敷長春藤廣場",
-              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2"
-            }
-          ]
-        },
-        {
-          "id": "d4_e8",
-          "time": "16:45 - 18:00",
-          "type": "晚餐",
-          "title": "名代炸豬排 Kappa",
-          "transport": "步行",
-          "note": "營業時間：11:20–14:00 / 17:00–19:30，建議提早排隊。",
-          "maps": [
-            {
-              "label": "名代炸豬排 Kappa",
-              "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E4%BB%A3%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%20%E3%81%8B%E3%81%A3%E3%81%B1%20%E5%80%89%E6%95%B7"
-            }
-          ]
-        },
-        {
-          "id": "d4_e9",
-          "time": "18:00 - 20:40",
-          "type": "景點",
-          "title": "倉敷未來公園（倉敷光之道路）",
-          "transport": "步行",
-          "mustGo": true,
-          "note": "約 15 萬顆 LED 冬季燈海，點燈時段 17:00–21:00。",
-          "extraLink": {
-            "label": "✨ 活動資訊頁",
-            "url": "https://todolist-japan.com/zh/kurashiki-kirameki-no-michi/"
-          },
-          "maps": [
-            {
-              "label": "倉敷未來公園",
-              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E3%81%BF%E3%82%89%E3%81%84%E5%85%AC%E5%9C%92"
-            }
-          ]
-        },
-        {
-          "id": "d4_e10",
-          "time": "20:40 - 21:00",
-          "type": "轉車",
-          "title": "倉敷未來公園 → VIA INN 岡山",
-          "transport": "JR電車"
-        },
-        {
-          "id": "d4_e11",
-          "time": "21:00 - 24:00",
-          "type": "休息",
-          "title": "VIA INN 岡山",
-          "note": "整理行李，迎接平安夜返程！"
         }
       ]
     },
