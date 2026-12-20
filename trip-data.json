@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T17:08:09.371Z",
+  "updatedAt": "2026-12-20T17:08:45.856Z",
   "hero": {
     "leftTag": "❄️ 2026.12.20 – 12.24（5天4夜）",
     "rightTag": "sylvia & Max 專屬手冊",
@@ -401,8 +401,8 @@
       "id": "day_4",
       "day": 4,
       "isoDate": "2026-12-23",
-      "date": "12/23 (三)",
-      "shortTitle": "Day 4",
+      "date": "12/22 (二)",
+      "shortTitle": "Day 3",
       "theme": "倉敷川船漂流・白壁老街＆光之道路",
       "badgeColor": "bg-yamabuki",
       "events": [
