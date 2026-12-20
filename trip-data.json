@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T17:09:32.120Z",
+  "updatedAt": "2026-12-20T17:10:53.014Z",
   "hero": {
     "leftTag": "❄️ 2026.12.20 – 12.24（5天4夜）",
     "rightTag": "sylvia & Max 專屬手冊",
@@ -422,18 +422,24 @@
         },
         {
           "id": "d4_e3",
-          "time": "09:00 - 09:45",
+          "time": "09:00 - 09:50",
           "type": "景點",
-          "title": "倉敷川船漂流（09:20 前報到／09:30 開始）",
+          "title": "倉敷川船漂流（09:50 前報到/10:00 開始）",
           "transport": "步行",
           "mustGo": true,
-          "note": "記得準時於 09:20 前至乘船處報到！",
+          "hasCoupon": false,
+          "note": "記得準時於 09:50 前至乘船處報到！",
           "maps": [
             {
-              "label": "倉敷川船乘船處",
-              "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E3%81%97%E3%81%8D%E5%B7%9D%E8%88%9F%E6%B5%81%E3%81%97"
+              "label": "倉敷川船漂流（09:50 前報到",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E5%80%89%E6%95%B7%E5%B7%9D%E8%88%B9%E6%BC%82%E6%B5%81%EF%BC%8809%3A50%20%E5%89%8D%E5%A0%B1%E5%88%B0"
+            },
+            {
+              "label": "10:00 開始）",
+              "url": "https://www.google.com/maps/search/?api=1&query=10%3A00%20%E9%96%8B%E5%A7%8B%EF%BC%89"
             }
-          ]
+          ],
+          "extraLink": null
         },
         {
           "id": "d4_e4",
